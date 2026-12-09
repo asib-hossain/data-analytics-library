@@ -14,10 +14,10 @@ This repository is the **central hub** for all subject-specific learning reposit
 
 | Subject | Repository | Status |
 |---|---|---|
-| Microsoft Excel | [excel-learning](https://github.com/asib-hossain/excel-learning) | Repository setup pending |
-| Python | [python-learning](https://github.com/asib-hossain/python-learning) | Coming soon |
-| SQL | [sql-learning](https://github.com/asib-hossain/sql-learning) | Planned |
-| Power BI | [power-bi-learning](https://github.com/asib-hossain/power-bi-learning) | Planned |
+| Microsoft Excel | `excel-learning` | Repository setup pending |
+| Python | `python-learning` | Coming soon |
+| SQL | `sql-learning` | Planned |
+| Power BI | `power-bi-learning` | Planned |
 
 > The subject links will become active as each repository is created and its learning materials are organized.
 
