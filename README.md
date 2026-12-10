@@ -14,33 +14,30 @@ This repository is the **central hub** for all subject-specific learning reposit
 
 | Subject | Repository | Status |
 |---|---|---|
-| Microsoft Excel | `excel-learning` | Repository setup pending |
-| Python | `python-learning` | Coming soon |
-| SQL | `sql-learning` | Planned |
-| Power BI | `power-bi-learning` | Planned |
+| Microsoft Excel | [Excel for Data Analytics](https://github.com/asib-hossain/excel-for-data-analytics) | Available |
+| Python | Python for Data Analytics | Planned |
+| SQL | SQL for Data Analytics | Planned |
+| Statistics | Statistics for Data Analytics | Planned |
+| Power BI | Power BI for Data Analytics | Planned |
+| Data Analytics Projects | Data Analytics Projects | Planned |
 
-> The subject links will become active as each repository is created and its learning materials are organized.
+## Main Learning Roadmap
 
-## Learning Roadmap
+Follow the complete [Data Analytics Learning Roadmap](./ROADMAP.md) to progress from beginner fundamentals to advanced skills, real-world projects, and portfolio preparation.
 
-The learning path will gradually cover:
-
-1. **Excel** — spreadsheets, formulas, data cleaning, analysis, and reporting.
-2. **Python** — programming fundamentals, data handling, analysis, and automation.
-3. **SQL** — querying, filtering, joining, and analyzing databases.
-4. **Power BI** — data modeling, visualization, dashboards, and reporting.
+The roadmap covers Excel, Statistics, SQL, Python, Power BI, Exploratory Data Analysis, practical projects, and job preparation.
 
 ## How to Use This Library
 
-1. Choose a subject from the table above.
-2. Open its dedicated repository.
-3. Start with the Beginner level and follow the recommended learning order.
-4. Practice with the examples and exercises.
-5. Explore projects to apply what you have learned.
+1. Start with the [Main Learning Roadmap](./ROADMAP.md).
+2. Follow the recommended learning order.
+3. Open the relevant subject repository for detailed notes and exercises.
+4. Practice with real datasets and build projects.
+5. Track your progress as you learn.
 
 ## Repository Structure
 
-This repository is intentionally kept as an index. Detailed subject notes and practice materials belong in their respective repositories.
+This repository is intentionally kept as a central index and roadmap. Detailed subject notes and practice materials belong in their respective repositories.
 
 ## Contributing
 
