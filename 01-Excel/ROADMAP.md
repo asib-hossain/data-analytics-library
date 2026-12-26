@@ -23,8 +23,8 @@ This roadmap shows the learning path for using Microsoft Excel in Data Analytics
 
 ## 3. Intermediate — Data Analysis Functions
 
-- [ ] Conditional calculations: SUMIF, SUMIFS
-- [ ] Conditional counting: COUNTIF, COUNTIFS
+- [x] Conditional calculations: SUMIF, SUMIFS
+- [x] Conditional counting: COUNTIF, COUNTIFS
 - [ ] Conditional averages: AVERAGEIF, AVERAGEIFS
 - [ ] Lookup functions: VLOOKUP, XLOOKUP
 - [ ] INDEX and MATCH
