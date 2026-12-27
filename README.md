@@ -14,7 +14,7 @@ This repository is the **central hub** for all subject-specific learning reposit
 
 | Subject | Repository | Status |
 |---|---|---|
-| Microsoft Excel | [Excel for Data Analytics](https://github.com/asib-hossain/excel-for-data-analytics) | Available |
+| Microsoft Excel | [Excel lesson index](./01-Excel/README.md) · [Excel for Data Analytics repository](https://github.com/asib-hossain/excel-for-data-analytics) | Available |
 | Python | Python for Data Analytics | Planned |
 | SQL | SQL for Data Analytics | Planned |
 | Statistics | Statistics for Data Analytics | Planned |
