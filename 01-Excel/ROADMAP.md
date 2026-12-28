@@ -16,7 +16,8 @@ This roadmap shows the learning path for using Microsoft Excel in Data Analytics
 ## 2. Beginner — Essential Functions
 
 - [ ] Logical functions: IF, AND, OR, NOT
-- [ ] Error handling: IFERROR
+- [x] Error handling: IFERROR
+- [x] Rounding numbers: ROUND
 - [ ] Basic text functions
 - [ ] Basic date and time functions
 - [ ] Relative, absolute, and mixed references
@@ -26,7 +27,8 @@ This roadmap shows the learning path for using Microsoft Excel in Data Analytics
 - [x] Conditional calculations: SUMIF, SUMIFS
 - [x] Conditional counting: COUNTIF, COUNTIFS
 - [ ] Conditional averages: AVERAGEIF, AVERAGEIFS
-- [ ] Lookup functions: VLOOKUP, XLOOKUP
+- [ ] VLOOKUP
+- [x] XLOOKUP
 - [ ] INDEX and MATCH
 - [ ] Text cleaning and extraction
 - [ ] Combining functions to solve business problems
@@ -37,6 +39,7 @@ This roadmap shows the learning path for using Microsoft Excel in Data Analytics
 - [ ] Handle blank and missing values
 - [ ] Fix inconsistent text and formats
 - [ ] Split and combine columns
+- [x] Clean extra ordinary spaces with TRIM
 - [ ] Convert text values into numbers and dates
 - [ ] Validate data and find errors
 
